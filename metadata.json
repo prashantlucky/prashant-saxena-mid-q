@@ -1,0 +1,6 @@
+{
+  "name": "Careermid.com",
+  "description": "India's premier portal for Govt and Private jobs, exam results, admit cards, college fee comparison, W3 coding courses, live practice code editor, and AI career planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
